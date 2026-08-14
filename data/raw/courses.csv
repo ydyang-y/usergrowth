@@ -1,0 +1,16 @@
+﻿course_id,course_name,category,difficulty,list_price
+C001,SQL数据分析基础,数据分析,BEGINNER,129.0
+C002,MySQL窗口函数实战,数据分析,INTERMEDIATE,199.0
+C003,Python数据清洗,数据分析,INTERMEDIATE,179.0
+C004,用户增长指标体系,运营,BEGINNER,149.0
+C005,A/B测试与实验分析,运营,INTERMEDIATE,219.0
+C006,电商运营数据分析,运营,INTERMEDIATE,189.0
+C007,Excel商业分析,办公效率,BEGINNER,99.0
+C008,Power BI可视化,数据分析,INTERMEDIATE,169.0
+C009,统计学入门,数据分析,BEGINNER,139.0
+C010,Hadoop离线计算,大数据,INTERMEDIATE,249.0
+C011,Hive数仓开发,大数据,INTERMEDIATE,269.0
+C012,Spark核心原理,大数据,ADVANCED,299.0
+C013,Java编程基础,开发,BEGINNER,159.0
+C014,Scala函数式编程,开发,INTERMEDIATE,209.0
+C015,产品运营方法论,运营,BEGINNER,119.0

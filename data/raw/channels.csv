@@ -1,0 +1,6 @@
+﻿channel_id,channel_name,channel_type,total_spend
+CH01,搜索广告,PAID,36000.0
+CH02,短视频广告,PAID,42000.0
+CH03,内容社区,PAID,23000.0
+CH04,应用商店,ORGANIC,9000.0
+CH05,老用户邀请,REFERRAL,15000.0
